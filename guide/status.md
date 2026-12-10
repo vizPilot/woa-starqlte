@@ -18,7 +18,7 @@ The project is still in development (Alpha). Expect some updates in the future.
 - [ ] Charging
 - [x] Display
 - [x] GPU ```Watching video, Miracast are not tested```
-- [ ] Touchscreen ```needed to write touch driver```
+- [x] Touchscreen
 - [x] UFS
 - [x] SD Card ```removing SD Card is not tested```
 - [x] USB ```Only with external power```
